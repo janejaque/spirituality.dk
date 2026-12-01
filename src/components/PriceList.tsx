@@ -63,7 +63,7 @@ const priceRows = [
 
 const PriceList = () => {
   return (
-    <section id="priser" className="py-24 bg-gradient-warm scroll-mt-24">
+    <section id="priser" className="py-24 bg-gradient-warm">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">

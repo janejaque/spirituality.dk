@@ -48,7 +48,7 @@ const testimonials = [
 
 const Testimonials = () => {
   return (
-    <section id="udtalelser" className="py-24 bg-gradient-mystical">
+    <section id="udtalelser" className="py-24 bg-gradient-mystical scroll-mt-[120px]">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <p className="font-body text-sm tracking-[0.2em] uppercase text-gold-light mb-3">

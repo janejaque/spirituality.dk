@@ -1,9 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import Services from "@/components/Services";
-import WhyMe from "@/components/WhyMe";
-import Testimonials from "@/components/Testimonials";
+import TabbedSections from "@/components/TabbedSections";
 import PriceList from "@/components/PriceList";
 import LedigeTider from "@/components/LedigeTider";
 import Contact from "@/components/Contact";
@@ -15,9 +13,7 @@ const Index = () => {
       <Navbar />
       <Hero />
       <About />
-      <Services />
-      <WhyMe />
-      <Testimonials />
+      <TabbedSections />
       <PriceList />
       <LedigeTider />
       <Contact />

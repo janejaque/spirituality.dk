@@ -192,7 +192,7 @@ const ServiceCard = ({ s }: { s: Service }) => (
 
 const Services = () => {
   return (
-    <section id="konsultationer" className="py-24 bg-gradient-warm">
+    <section id="konsultationer" className="py-24 bg-gradient-warm scroll-mt-[120px]">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <p className="font-body text-sm tracking-[0.2em] uppercase text-accent mb-3">
@@ -279,6 +279,8 @@ const Services = () => {
               src={konsultationRum}
               alt="Roligt konsultationsrum med lænestol, levende lys og blomster"
               loading="lazy"
+              width={1466}
+              height={1920}
               className="w-full h-auto object-cover"
             />
           </div>

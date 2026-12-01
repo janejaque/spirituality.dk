@@ -3,7 +3,7 @@ import janePortrait2 from "@/assets/jane-portrait2.jpg";
 
 const About = () => {
   return (
-    <section id="om-mig" className="py-24 bg-gradient-rose-warm">
+    <section id="om-mig" className="py-24 bg-gradient-rose-warm scroll-mt-24">
       <div className="container mx-auto px-4 max-w-4xl">
         <p className="font-body text-sm tracking-[0.2em] uppercase text-accent mb-3">
           Om mig
@@ -21,6 +21,8 @@ const About = () => {
                 alt="Jane Jaqué"
                 className="w-full h-auto object-cover brightness-110 contrast-105"
                 loading="lazy"
+                width={1179}
+                height={1668}
               />
             </div>
           </div>
