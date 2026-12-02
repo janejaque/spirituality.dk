@@ -2,13 +2,15 @@ import { useEffect, useRef, useState } from "react";
 import Services from "@/components/Services";
 import WhyMe from "@/components/WhyMe";
 import Testimonials from "@/components/Testimonials";
+import SoMe from "@/components/SoMe";
 
-type TabId = "konsultationer" | "hvorfor-vaelge-mig" | "udtalelser";
+type TabId = "konsultationer" | "hvorfor-vaelge-mig" | "udtalelser" | "some";
 
 const tabs: { id: TabId; label: string }[] = [
   { id: "konsultationer", label: "Konsultationer & events" },
   { id: "hvorfor-vaelge-mig", label: "Hvorfor vælge mig" },
   { id: "udtalelser", label: "Udtalelser" },
+  { id: "some", label: "SoMe" },
 ];
 
 // Fixed navbar is ~57px tall (measured). The tab bar is the container's first
@@ -60,7 +62,7 @@ const TabbedSections = () => {
           <div
             role="tablist"
             aria-label="Sektioner"
-            className="flex items-center gap-2 md:gap-4 overflow-x-auto whitespace-nowrap py-3"
+            className="flex w-full items-center gap-2 md:gap-4 overflow-x-auto whitespace-nowrap py-3"
           >
             {tabs.map((t) => (
               <button
@@ -87,6 +89,7 @@ const TabbedSections = () => {
         {active === "konsultationer" && <Services />}
         {active === "hvorfor-vaelge-mig" && <WhyMe />}
         {active === "udtalelser" && <Testimonials />}
+        {active === "some" && <SoMe />}
       </div>
     </div>
   );
