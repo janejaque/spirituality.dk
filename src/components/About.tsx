@@ -1,5 +1,5 @@
 import janePortrait1 from "@/assets/jane-portrait1.jpg";
-import janePortrait2 from "@/assets/jane-portrait2.jpg";
+import janePortrait2 from "@/assets/jane-portrait-om-mig.jpg";
 
 const About = () => {
   return (
@@ -22,7 +22,7 @@ const About = () => {
                 className="w-full h-auto object-cover brightness-110 contrast-105"
                 loading="lazy"
                 width={1179}
-                height={1668}
+                height={1171}
               />
             </div>
           </div>
