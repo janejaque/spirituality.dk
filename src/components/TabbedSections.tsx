@@ -86,10 +86,10 @@ const TabbedSections = () => {
       </div>
 
       <div role="tabpanel">
-        {active === "konsultationer" && <Services />}
-        {active === "hvorfor-vaelge-mig" && <WhyMe />}
-        {active === "udtalelser" && <Testimonials />}
-        {active === "some" && <SoMe />}
+        <div hidden={active !== "konsultationer"}><Services /></div>
+        <div hidden={active !== "hvorfor-vaelge-mig"}><WhyMe /></div>
+        <div hidden={active !== "udtalelser"}><Testimonials /></div>
+        <div hidden={active !== "some"}><SoMe /></div>
       </div>
     </div>
   );
