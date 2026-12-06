@@ -32,7 +32,7 @@ const WhyMe = () => {
               src={janePortrait}
               alt="Portræt af Jane Jaqué"
               loading="lazy"
-              className="w-48 h-48 md:w-56 md:h-56 rounded-full object-cover shadow-lg flex-shrink-0"
+              className="w-48 h-48 md:w-56 md:h-56 rounded-full object-cover object-[50%_25%] shadow-lg flex-shrink-0"
             />
             <div className="font-body text-muted-foreground leading-relaxed text-center md:text-left space-y-4">
               <p>
