@@ -111,6 +111,11 @@ const events = [
   },
 ];
 
+const eventTicketUrl = "https://www.raskudvikling.dk/loeft-din-energi/";
+
+const eventNote =
+  "Jeg glæder mig meget til en smuk dag med dybde.";
+
 const groupNote =
   "Jeg holder arrangementer for mindre grupper i København Sv. Afsæt gerne et par timer, så vi får god tid sammen. Priserne er vejledende – skriv til mig, så aftaler vi indhold og det nærmere, så det passer til jer.";
 
@@ -222,6 +227,62 @@ const Services = () => {
             Events
           </h3>
           <div className="w-12 h-0.5 bg-accent mx-auto mt-3" />
+        </div>
+
+        <div id="event" className="max-w-4xl mx-auto mb-10 scroll-mt-[120px]">
+          <div className="bg-card rounded-xl overflow-hidden border border-accent/40 shadow-md shadow-primary/10">
+            <div className="p-8 md:p-10">
+              <p className="font-body text-xs tracking-[0.2em] uppercase text-accent mb-3">
+                Særligt arrangement
+              </p>
+              <h3 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-4">
+                En dag med ro og glæde – sammen med Iben Rask
+              </h3>
+              <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed mb-6 whitespace-pre-line">
+                {"Sammen med Iben Rask inviterer jeg til et arrangement, der tager afsæt i ro og glæde – med drømmerejser og meditation som røde tråde.\n\nEn dag hvor vi finder ned i roen, mærker glæden og lader os føre med på en drømmerejse. Vi arbejder med meditation og nærvær, og jeg giver clairvoyant vejledning, så du går hjem med ro, glæde og ny retning.\n\nDer er et begrænset antal pladser."}
+              </p>
+              <div className="grid sm:grid-cols-3 gap-4 mb-8">
+                <div className="bg-accent/10 border border-accent/30 rounded-xl px-4 py-4 text-center">
+                  <p className="font-body text-[10px] uppercase tracking-[0.18em] text-muted-foreground mb-1">
+                    Dato
+                  </p>
+                  <p className="font-heading text-base font-semibold text-foreground">
+                    6. februar 2027
+                  </p>
+                </div>
+                <div className="bg-accent/10 border border-accent/30 rounded-xl px-4 py-4 text-center">
+                  <p className="font-body text-[10px] uppercase tracking-[0.18em] text-muted-foreground mb-1">
+                    Sted
+                  </p>
+                  <p className="font-heading text-base font-semibold text-foreground">
+                    Østerbro, København
+                  </p>
+                </div>
+                <div className="bg-accent/10 border border-accent/30 rounded-xl px-4 py-4 text-center">
+                  <p className="font-body text-[10px] uppercase tracking-[0.18em] text-muted-foreground mb-1">
+                    Indhold
+                  </p>
+                  <p className="font-heading text-base font-semibold text-foreground">
+                    Ro, glæde, drømmerejser &amp; meditation
+                  </p>
+                </div>
+              </div>
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 pt-6 border-t border-border">
+                <a
+                  href={eventTicketUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-7 py-3.5 rounded-full font-body text-sm tracking-[0.12em] uppercase hover:bg-navy-light transition-colors duration-300"
+                >
+                  <span aria-hidden="true">✧</span>
+                  Køb billet her
+                </a>
+                <p className="font-heading text-lg italic text-accent">
+                  {eventNote}
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div className="max-w-4xl mx-auto mb-6">

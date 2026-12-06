@@ -25,7 +25,9 @@ const TabbedSections = () => {
   // Follow navbar/hash links (#konsultationer, #hvorfor-vaelge-mig, #udtalelser)
   useEffect(() => {
     const syncFromHash = () => {
-      const hash = window.location.hash.replace("#", "") as TabId;
+      const raw = window.location.hash.replace("#", "");
+      // The event block lives inside the "Konsultationer & events" tab.
+      const hash = (raw === "event" ? "konsultationer" : raw) as TabId;
       if (!tabs.some((t) => t.id === hash)) return;
       setActive(hash);
       requestAnimationFrame(() =>

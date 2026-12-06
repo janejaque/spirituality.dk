@@ -4,6 +4,7 @@ import logo from "@/assets/spirituality-logo.jpg";
 const navLinks = [
   { label: "Om mig", href: "#om-mig" },
   { label: "Konsultationer", href: "#konsultationer" },
+  { label: "Event", href: "#event" },
   { label: "Hvorfor vælge mig", href: "#hvorfor-vaelge-mig" },
   { label: "Udtalelser", href: "#udtalelser" },
   { label: "Prisliste", href: "#priser" },
