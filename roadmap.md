@@ -5,3 +5,6 @@
 - [x] Verificér fanebladsskift + menu-landing i browser og commit
 - [x] Event-blok: arrangement med Iben Rask 6. februar 2027 på Østerbro (ro & glæde, drømmerejser, meditation) + "Køb billet"-knap
 - [x] Billetlink: https://www.raskudvikling.dk/loeft-din-energi/ er indsat i "Køb billet her"-knappen (eventTicketUrl i Services.tsx)
+
+- [x] Fjern "Intuitiv tegning / maling" og "Guidet meditation for begyndere"
+- [ ] Janes besked sluttede med "og" – afventer resten

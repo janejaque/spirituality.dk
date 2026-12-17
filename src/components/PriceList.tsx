@@ -45,16 +45,6 @@ const priceRows = [
     price: "1700 kr.",
   },
   {
-    name: "Guidet meditation for begyndere",
-    detail: "2-7 deltagere · pr. person",
-    price: "150 kr.",
-  },
-  {
-    name: "Intuitiv tegning / maling",
-    detail: "Gruppe, 2-7 personer · drikke og snacks inkl.",
-    price: "1200 kr.",
-  },
-  {
     name: "Gavekort",
     detail: "Tilpasses efter aftale",
     price: "Efter aftale",

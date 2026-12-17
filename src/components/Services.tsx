@@ -5,8 +5,6 @@ import foraeldreBarnImg from "@/assets/foraeldre-barn.jpg";
 import tarotTraekningImg from "@/assets/tarot-traekning.jpg";
 import orakelImg from "@/assets/orakel-englekort.jpg";
 import gruppeImg from "@/assets/gruppe-veninder.jpg";
-import drommeImg from "@/assets/drommerejse.jpg";
-import intuitivImg from "@/assets/intuitiv-tegning.jpg";
 import gavekortImg from "@/assets/gavekort.jpg";
 
 const featured = {
@@ -88,26 +86,6 @@ const events = [
     icon: "✦",
     image: gruppeImg,
     imageAlt: "Hyggeligt bord med tekopper, tørrede blomster og levende lys til venindeaften",
-  },
-  {
-    title: "Guidet meditation for begyndere",
-    desc: "En guidet meditation for dig og dine veninder, der ønsker at finde ind til roen, styrke nærværet og lære grundteknikkerne i meditation. Vi starter med en let kropsafslapning, så I roligt kan lande i nuet og mærke jer selv.\n\n\nMeditationen er særligt velegnet til begyndere og fokuserer på åndedrættet, indre ro og nærvær. Bagefter tilbyder jeg gerne et clairvoyant budskab, hvis du/i ønsker det.\n\n\nDer er også tid til spørgsmål om den spirituelle verden efter meditation og clairvoyance.\n\n\nDer skal mindst være 2 deltagere og max 7.",
-    duration: "Drikke og lidt snacks inkluderet",
-    price: "150 kr. pr. person",
-    group: false,
-    icon: "❋",
-    image: drommeImg,
-    imageAlt: "Ametystkrystal og stearinlys på blødt cremetæppe – rolig meditationsstemning",
-  },
-  {
-    title: "Intuitiv tegning / maling",
-    desc: "Et kreativt forløb med intuitiv tegning eller maling, hvor du får lov at udtrykke dig frit. Vi går i dybden med det intuitive og giver det indre udtryk gennem farver og former, så du kan lære dig selv bedre at kende. Der er mulighed for et efterfølgende clairvoyant budskab, hvis I ønsker det.\n\nHvis du vælger clairvoyance-delen, er den meget ærlig og dybdegående, og den kan sætte stærke følelser i gang.",
-    duration: "Drikke og lidt snacks inkluderet",
-    price: "1200 kr.",
-    group: true,
-    icon: "✧",
-    image: intuitivImg,
-    imageAlt: "Akvarelpensler, palet og blødt farvet papir i varme jordtoner",
   },
 ];
 
