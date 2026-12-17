@@ -1,6 +1,6 @@
 # Roadmap
 
-- [x] SoMe som fjerde faneblad i den eksisterende fanebar (bruger bekræfter placering)
+- [x] Én hovedmenu uden ekstra fanebar; konsultationer, hvorfor vælge mig, udtalelser og SoMe åbnes fra hovedmenuen
 - [x] Facebook-siden "Clairvoyance. Bliv set find ro og retning" – Jane skal ikke have den indlagt nu; knappen behøver ikke ændres
 - [x] Verificér fanebladsskift + menu-landing i browser og commit
 - [x] Event-blok: arrangement med Iben Rask 6. februar 2027 på Østerbro (ro & glæde, drømmerejser, meditation) + "Køb billet"-knap

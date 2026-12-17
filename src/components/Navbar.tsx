@@ -1,5 +1,4 @@
 import { useState } from "react";
-import logo from "@/assets/spirituality-logo.jpg";
 
 const navLinks = [
   { label: "Om mig", href: "#om-mig" },
@@ -17,7 +16,7 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border/50">
+    <nav aria-label="Hovedmenu" className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border/50">
       <div className="container mx-auto flex items-center justify-between py-3 px-4">
         <a href="#" className="flex items-center gap-3">
           <span className="font-heading text-xl md:text-2xl font-light text-foreground tracking-wide">
@@ -26,7 +25,7 @@ const Navbar = () => {
         </a>
 
         {/* Desktop */}
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden xl:flex items-center gap-4 whitespace-nowrap">
           {navLinks.map((link) => (
             <li key={link.href}>
               <a
@@ -49,9 +48,11 @@ const Navbar = () => {
 
         {/* Mobile toggle */}
         <button
-          className="md:hidden text-foreground"
+          className="xl:hidden text-foreground p-2"
           onClick={() => setOpen(!open)}
           aria-label="Menu"
+          aria-expanded={open}
+          aria-controls="hovedmenu-links"
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {open ? (
@@ -65,7 +66,7 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden bg-background border-b border-border px-4 pb-4">
+        <div id="hovedmenu-links" className="xl:hidden bg-background border-b border-border px-4 pb-4 max-h-[calc(100dvh-72px)] overflow-y-auto">
           <ul className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <li key={link.href}>
