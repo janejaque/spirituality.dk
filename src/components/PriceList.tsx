@@ -27,7 +27,7 @@ const priceRows = [
   {
     name: "Tarotkort trækning",
     detail: "Foto og personlig tolkning sendes pr. mail",
-    price: "149 kr.",
+    price: "200 kr.",
   },
   {
     name: "Find ind til din egen spiritualitet",
