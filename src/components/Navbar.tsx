@@ -48,14 +48,14 @@ const Navbar = () => {
 
         {/* Mobile toggle */}
         <button
-          className="xl:hidden flex items-center gap-2 text-foreground p-2"
+          className="xl:hidden flex items-center gap-3 text-primary bg-background border-2 border-primary/70 rounded-lg px-4 py-2 shadow-sm hover:bg-primary/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           onClick={() => setOpen(!open)}
           aria-label="Oversigt"
           aria-expanded={open}
           aria-controls="hovedmenu-links"
         >
-          <span className="font-body text-sm font-medium">Oversigt</span>
-          <svg aria-hidden="true" className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <span className="font-body text-base font-semibold">Oversigt</span>
+          <svg aria-hidden="true" className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {open ? (
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             ) : (
