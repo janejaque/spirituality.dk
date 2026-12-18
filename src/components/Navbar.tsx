@@ -50,11 +50,11 @@ const Navbar = () => {
         <button
           className="xl:hidden flex items-center gap-2 text-foreground p-2"
           onClick={() => setOpen(!open)}
-          aria-label="Menu"
+          aria-label="Oversigt"
           aria-expanded={open}
           aria-controls="hovedmenu-links"
         >
-          <span className="font-body text-sm font-medium">Menu</span>
+          <span className="font-body text-sm font-medium">Oversigt</span>
           <svg aria-hidden="true" className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {open ? (
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
