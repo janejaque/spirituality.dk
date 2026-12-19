@@ -3,15 +3,24 @@ import seminarImg from "@/assets/seminar-spirituel.jpg";
 import clairvoyantImg from "@/assets/clairvoyant-vejledning.jpg";
 import foraeldreBarnImg from "@/assets/foraeldre-barn.jpg";
 import tarotTraekningImg from "@/assets/tarot-traekning.jpg";
-import orakelImg from "@/assets/orakel-englekort.jpg";
-import gruppeImg from "@/assets/gruppe-veninder.jpg";
 import gavekortImg from "@/assets/gavekort.jpg";
 
 const featured = {
   title: "Find ind til din egen spiritualitet",
-  desc: "Et arrangement for dig, der gerne vil forstå den spirituelle verden bedre.\n\nJeg taler om sammenhænge og redskaber, der bruges til at komme i kontakt med det spirituelle, og hvor de forskellige elementer historisk trækker deres inspiration fra. Den spirituelle og alternative verden væver nemlig tråde ud i mange forskellige religioner og traditioner, og der findes ikke én enkelt vej – hvert menneske finder sin egen.\n\nDu kan stille alle de spørgsmål, du har på hjertet, og vi slutter af med en lille øvelse i, hvordan du skaber ro i dig selv, så du kan mærke din egen spiritualitet. Mærk roen og glæden indeni dig selv. Hvert menneskes vej ind i det er unik.\n\nDer vil være inspiration til alle sanser og der vil være mulighed for at dufte, smage, se og føle.\n\nAftenen foregår i trygge rammer, hvor alle sanser bruges, og du får en aften i selskab med venner. Afsæt gerne et par timer til en god sammenkomst.",
-  duration: "Drikke og lidt snacks inkluderet",
-  price: "1500 kr.",
+  themes: [
+    {
+      title: "Tarot-, orakel- og englekort",
+      desc: "Et tema med fokus på at mærke din egen spiritualitet. I får en introduktion til tarot-, orakel- og englekort og arbejder med, hvordan kortene kan give indsigt og inspiration. Jeg giver clairvoyante budskaber, og der er tid til jeres spørgsmål undervejs.",
+      icon: "✺",
+    },
+    {
+      title: "Clairvoyance for en mindre gruppe",
+      desc: "En nærværende clairvoyance for en mindre gruppe, hvor I hver især kan få personlige budskaber. Vi samles i trygge rammer med ro og tid til både fællesskabet og den enkeltes oplevelse.",
+      icon: "✦",
+    },
+  ],
+  duration: "Drikke og snacks inkluderet",
+  price: "Fra 1200 kr.",
   icon: "✶",
   image: seminarImg,
   imageAlt: "Krystalkugle, tarotkort og levende lys i bløde varme toner",
@@ -65,37 +74,13 @@ const consultations = [
   },
 ];
 
-const events = [
-  {
-    title: "Tarot/orakel og englekort - en venindeaften",
-    desc: "En aften for veninder med fokus på tarot-, orakel- og englekort.\n\n\nI får en introduktion til kortene og de måder, de kan bruges på, så I trygt kan lære den spirituelle verden at kende. Bagefter inviterer jeg jer til en let kropsafslapning, hvor I kan lade skuldrene falde og finde jeres indre ro. Når I er landet, trækker I hver især et englekort, og hvis det føles rigtigt, tuner jeg ind på hver enkelt af jer – så I får et personligt budskab med jer hjem.\n\n\nDer vil også være tid til, at jeg besvarer spørgsmål om den spirituelle verden.\n\n\nEn samhørig måde at dele oplevelsen på – sammen med veninder.",
-    duration: "Drikke og lidt snacks inkluderet",
-    price: "1000 kr.",
-    group: true,
-    icon: "✺",
-    image: orakelImg,
-    imageAlt: "Englekort lagt ud i vifte med fjer og tørrede blomster",
-  },
-  {
-    title: "Clairvoyance for venindegruppe/polterabend",
-    desc: "En nærværende clairvoyance for dig og dine veninder, hvor I hver især bliver set og mødt, præcis der hvor I er.\n\nVi samles i trygge rammer, og I får alle jeres helt egne, personlige budskaber med hjem – små vink fra universet, der kan lyse jeres vej videre.\n\nEventet kan kombineres med et par aktiviteter, hvor du arbejder med din egen spirituelle side, imens du venter på det bliver din tur til en personlig clairvoyance. Hyggeligt, sjovt og med dybde.\n\nEn oplevelse, der passer smukt til en venindeaften eller polterabend, hvor I både er sammen og hver for sig får noget helt unikt med jer.",
-    duration: "Drikke med og uden alkohol samt snacks inkluderet",
-    price: "1700 kr.",
-    group: true,
-    groupSize: "5-10 personer",
-    icon: "✦",
-    image: gruppeImg,
-    imageAlt: "Hyggeligt bord med tekopper, tørrede blomster og levende lys til venindeaften",
-  },
-];
-
 const eventTicketUrl = "https://www.raskudvikling.dk/loeft-din-energi/";
 
 const eventNote =
   "Jeg glæder mig meget til en smuk dag med dybde.";
 
 const groupNote =
-  "Jeg holder arrangementer for mindre grupper i København Sv. Afsæt gerne et par timer, så vi får god tid sammen. Priserne er vejledende – skriv til mig, så aftaler vi indhold og det nærmere, så det passer til jer.";
+  "Jeg holder arrangementer for mindre grupper i København Sv. Afsæt gerne et par timer, så vi får god tid sammen.";
 
 type Service = {
   title: string;

@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Saml gruppearrangementerne under "Find ind til din egen spiritualitet" med to temaer og pris fra 1200 kr.
+
 - [x] Åbn konsultationer/events, Hvorfor vælge mig, Udtalelser og SoMe via Oversigt i stedet for at vise alle samtidig
 
 - [x] Én hovedmenu uden ekstra fanebar; konsultationer, hvorfor vælge mig, udtalelser og SoMe åbnes fra hovedmenuen

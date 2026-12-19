@@ -31,18 +31,8 @@ const priceRows = [
   },
   {
     name: "Find ind til din egen spiritualitet",
-    detail: "Event for gruppe, 2-7 personer · drikke og snacks inkl.",
-    price: "1500 kr.",
-  },
-  {
-    name: "Tarot/orakel og englekort – venindeaften",
-    detail: "Gruppe, 2-7 personer · drikke og snacks inkl.",
-    price: "1000 kr.",
-  },
-  {
-    name: "Clairvoyance for venindegruppe/polterabend",
-    detail: "Gruppe, 5-10 personer · drikke og snacks inkl.",
-    price: "1700 kr.",
+    detail: "To temaer for vennegrupper eller polterabend · prisen afhænger af deltagerantal",
+    price: "Fra 1200 kr.",
   },
   {
     name: "Gavekort",
