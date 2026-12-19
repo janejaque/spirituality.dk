@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Åbn konsultationer/events, Hvorfor vælge mig, Udtalelser og SoMe via Oversigt i stedet for at vise alle samtidig
+
 - [x] Én hovedmenu uden ekstra fanebar; konsultationer, hvorfor vælge mig, udtalelser og SoMe åbnes fra hovedmenuen
 - [x] Facebook-siden "Clairvoyance. Bliv set find ro og retning" – Jane skal ikke have den indlagt nu; knappen behøver ikke ændres
 - [x] Verificér fanebladsskift + menu-landing i browser og commit
