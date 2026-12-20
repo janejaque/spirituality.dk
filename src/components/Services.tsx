@@ -267,9 +267,22 @@ const Services = () => {
               <h3 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-3">
                 {featured.title}
               </h3>
-              <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed mb-6 whitespace-pre-line">
-                {featured.desc}
-              </p>
+              <div className="grid sm:grid-cols-2 gap-4 mb-6">
+                {featured.themes.map((t) => (
+                  <div
+                    key={t.title}
+                    className="bg-accent/10 border border-accent/30 rounded-xl p-5"
+                  >
+                    <span className="text-2xl text-accent block mb-2">{t.icon}</span>
+                    <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
+                      {t.title}
+                    </h4>
+                    <p className="font-body text-sm text-muted-foreground leading-relaxed">
+                      {t.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
               <div className="flex items-center justify-between pt-4 border-t border-border">
                 <span className="font-body text-xs text-muted-foreground tracking-wide">
                   {featured.duration}
@@ -279,18 +292,12 @@ const Services = () => {
                     {featured.price}
                   </span>
                   <p className="font-body text-[10px] text-muted-foreground mt-1">
-                    Prisen er for hele gruppen på 2-7 personer
+                    Prisen afhænger af deltagerantal
                   </p>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-          {events.map((s) => (
-            <ServiceCard key={s.title} s={s} />
-          ))}
         </div>
 
         <p className="max-w-2xl mx-auto mt-12 text-center font-body text-sm text-muted-foreground leading-relaxed">
