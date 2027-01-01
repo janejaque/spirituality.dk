@@ -50,12 +50,18 @@ const Footer = () => {
 
           <div className="w-full max-w-xs h-px bg-primary-foreground/10 mb-8" />
 
-          <div className="font-body text-xs text-primary-foreground/50 max-w-2xl mb-3 space-y-2">
+          <div className="font-body text-base text-primary-foreground max-w-2xl mb-8 space-y-4 leading-relaxed rounded-xl border border-primary-foreground/30 bg-primary-foreground/10 p-6 md:p-8">
+            <h3 className="font-heading text-2xl md:text-3xl font-semibold text-gold-light">
+              Praktisk information
+            </h3>
             <p>
-              <span className="font-semibold">Det med småt:</span> Ved afbud indenfor 12 timer eller udeblivelse, betales der fuld pris for konsultationen.
+              Ved afbud indenfor 12 timer eller udeblivelse, betales der fuld pris for konsultationen.
             </p>
             <p>
               Er du forsinket, afsluttes konsultationen på det i forvejen aftalte tidspunkt.
+            </p>
+            <p>
+              Du er velkommen til at lave en lydoptagelse af clairvoyancekonsultationen til privat brug.
             </p>
             <p>
               Der er tre timers gratis parkering. Nærmeste S-togs station hedder Sydhavn, og nærmeste Metro station hedder Mozarts Plads.
