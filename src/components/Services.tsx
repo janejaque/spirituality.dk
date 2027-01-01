@@ -36,6 +36,10 @@ const consultations = [
     ],
     duration: "45 minutter eller 20 minutter",
     price: "945 kr. / 500 kr.",
+    pricingOptions: [
+      { duration: "45 min.", price: "945 kr." },
+      { duration: "20 min.", price: "500 kr." },
+    ],
     group: false,
     icon: "✦",
     image: clairvoyantImg,
@@ -45,7 +49,7 @@ const consultations = [
     title: "Clairvoyant vejledning forældre-barn relation",
     desc: "Jeg stiller ind på dig og din relation til dit barn. Jeg kan se dit og dit barns unikke personlighed og derudfra kan jeg give dig helt specifikke redskaber, så I kan komme videre på en støttende måde.\n\nClairvoyancen foregår uden barnet til stede – det er dig, der er med, og jeg taler med dig alene.\n\nEn clairvoyant vejledning med særligt fokus på forældre-barn-relationen og familiens dynamik. Clairvoyancen kombineres med tips og erfaringer fra mange års arbejde med børnefamilier. Ofte er det de små, enkle justeringer, der skaber de største forandringer og en lettere hverdag for hele familien.\n\nBørn gør, hvad de kan med det, de har. Jeg kan se barnets oplevelse af sig selv, og hvordan der kan arbejdes med relationen, så I møder hinanden på en støttende måde.\n\nDu medbringer det tema eller den udfordring, der fylder, og vi kigger på det sammen med ét mål: at støtte jer bedst muligt.",
     clipCard: "Klippekort: 3 konsultationer à 45 min. – 2500 kr.",
-    duration: "45 min",
+    duration: "45 min.",
     price: "945 kr.",
     group: false,
     icon: "❋",
@@ -88,6 +92,7 @@ type Service = {
   clipCard?: string | string[];
   duration?: string;
   price?: string;
+  pricingOptions?: { duration: string; price: string }[];
   group: boolean;
   groupSize?: string;
   icon: string;
@@ -98,9 +103,9 @@ type Service = {
 const ServiceCard = ({ s }: { s: Service }) => (
   <div
     key={s.title}
-    className="group bg-card rounded-xl overflow-hidden border border-border hover:border-accent/40 transition-all duration-500 hover:shadow-lg hover:-translate-y-1"
+    className="group flex flex-col bg-card rounded-xl overflow-hidden border border-border hover:border-accent/40 transition-all duration-500 hover:shadow-lg hover:-translate-y-1"
   >
-    <div className="aspect-[4/3] overflow-hidden">
+    <div className="aspect-[4/3] shrink-0 overflow-hidden">
       <img
         src={s.image}
         alt={s.imageAlt}
@@ -110,7 +115,7 @@ const ServiceCard = ({ s }: { s: Service }) => (
         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
       />
     </div>
-    <div className="p-8">
+    <div className="p-6 sm:p-8 flex flex-col flex-1">
       <div className="flex items-center justify-between mb-4">
         <span className="text-3xl text-accent block">{s.icon}</span>
       </div>
@@ -121,37 +126,36 @@ const ServiceCard = ({ s }: { s: Service }) => (
         {s.desc}
       </p>
       {(s.duration || s.price) && (
-        <div className="flex items-center justify-between pt-4 border-t border-border">
-          {s.duration ? (
-            <span className="font-body text-xs text-muted-foreground tracking-wide">
-              {s.duration}
-            </span>
-          ) : (
-            <span />
+        <div className="mt-auto pt-5 border-t border-border font-body text-sm leading-relaxed text-foreground" data-testid="consultation-pricing">
+          <dl className="space-y-3">
+            {(s.pricingOptions ?? [{ duration: s.duration, price: s.price }]).map((option) => (
+              <div key={option.duration} className="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-4">
+                <dt>{option.duration}</dt>
+                <dd className="font-semibold tabular-nums whitespace-nowrap">{option.price}</dd>
+              </div>
+            ))}
+          </dl>
+          {s.clipCard && (
+            <div className="mt-5 pt-4 border-t border-border">
+              <p className="font-semibold mb-3">Klippekort</p>
+              <dl className="space-y-3">
+                {(Array.isArray(s.clipCard) ? s.clipCard : [s.clipCard]).map((c) => {
+                  const [details, price] = c.replace(/^Klippekort: /, "").split(" – ");
+                  return (
+                    <div key={c} className="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-4">
+                      <dt>{details}</dt>
+                      <dd className="font-semibold tabular-nums whitespace-nowrap">{price}</dd>
+                    </div>
+                  );
+                })}
+              </dl>
+            </div>
           )}
-          <div className="text-right">
-            {s.price && (
-              <span className="font-heading text-lg font-semibold text-accent">
-                {s.price}
-              </span>
-            )}
-            {s.clipCard &&
-              (Array.isArray(s.clipCard) ? s.clipCard : [s.clipCard]).map(
-                (c) => (
-                  <p
-                    key={c}
-                    className="font-heading text-sm font-semibold text-accent mt-1"
-                  >
-                    {c}
-                  </p>
-                )
-              )}
-            {s.group && s.price && (
-              <p className="font-body text-[10px] text-muted-foreground mt-1">
-                Prisen er for hele gruppen på {s.groupSize ?? "2-7 personer"}
-              </p>
-            )}
-          </div>
+          {s.group && s.price && (
+            <p className="text-muted-foreground mt-3">
+              Prisen er for hele gruppen på {s.groupSize ?? "2-7 personer"}
+            </p>
+          )}
         </div>
       )}
     </div>
