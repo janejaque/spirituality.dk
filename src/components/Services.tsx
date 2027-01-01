@@ -287,18 +287,16 @@ const Services = () => {
                   </div>
                 ))}
               </div>
-              <div className="flex items-center justify-between pt-4 border-t border-border">
-                <span className="font-body text-xs text-muted-foreground tracking-wide">
-                  {featured.duration}
-                </span>
-                <div className="text-right">
-                  <span className="font-heading text-lg font-semibold text-accent">
-                    {featured.price}
-                  </span>
-                  <p className="font-body text-[10px] text-muted-foreground mt-1">
-                    Prisen afhænger af deltagerantal
-                  </p>
-                </div>
+              <div className="pt-5 border-t border-border font-body text-sm leading-relaxed text-foreground" data-testid="spirituality-pricing">
+                <dl>
+                  <div className="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-4">
+                    <dt>{featured.duration}</dt>
+                    <dd className="font-semibold tabular-nums whitespace-nowrap">{featured.price}</dd>
+                  </div>
+                </dl>
+                <p className="text-muted-foreground mt-3">
+                  Prisen afhænger af deltagerantal
+                </p>
               </div>
             </div>
           </div>
