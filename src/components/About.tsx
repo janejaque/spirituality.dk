@@ -30,7 +30,7 @@ const About = () => {
           <p className="mb-6 whitespace-pre-line">
             Jeg er over 50 år og har gennem mere end tre årtier vejledt, støttet og rådgivet børn, unge og deres forældre. I mit arbejdsliv har jeg været pædagog, rådgiver og leder, og jeg har arbejdet med forskning. Det, der altid har drevet mig, er en dyb nysgerrighed på de menneskelige relationer – og det har ført mig både gennem praksis, den akademiske verden og ind i den clairvoyante og intuitive verden.
 
-Mine clairvoyante evner har jeg haft hele livet, og jeg har brugt dem gennem hele mit liv – både i det daglige og i det arbejde, jeg har lavet med mennesker. Min akademiske baggrund har givet mig et kritisk og analytisk blik. Tidligere troede jeg, at min evne til at se det unikke i hvert menneske udelukkende kom fra mange års erfaring. I dag kan jeg klart skelne mellem erfaring, faglig viden og mine clairvoyante evner – og det giver dig en vejledning, der er både jordnær og dyb.
+Mine clairvoyante evner har jeg haft hele livet, og jeg har brugt dem i det daglige og i det arbejde, jeg har lavet med mennesker. Min akademiske baggrund har givet mig et kritisk og analytisk blik. Tidligere troede jeg, at min evne til at se det unikke i hvert menneske udelukkende kom fra mange års erfaring. I dag kan jeg klart skelne mellem erfaring, faglig viden og mine clairvoyante evner – og det giver dig en vejledning, der er både jordnær og dyb.
 
 Jeg er uddannet clairvoyant ved Tove Lucka Kofoed på Center for Indre Respons, og siden jeg begyndte min uddannelse i 2021 har jeg opbygget en del erfaring med at give clairvoyancekonsultationer.
           </p>
