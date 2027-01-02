@@ -18,16 +18,11 @@ const LedigeTider = () => {
           </div>
 
           <div className="bg-card rounded-2xl border border-accent/30 shadow-sm px-8 py-10">
-            <p className="font-heading text-2xl font-light text-foreground mb-6 flex items-center gap-3">
-              <span className="text-gold text-xl" aria-hidden="true">☾</span>
-              Onsdage &amp; lørdage – samt tirsdage &amp; fredage aften
-            </p>
-
             <div className="space-y-6 font-body text-foreground leading-relaxed">
               <div className="bg-accent/10 border border-accent/30 rounded-xl px-6 py-5">
                 <p className="font-heading text-lg font-semibold text-foreground">
                   Der kan bookes clairvoyancekonsultationer onsdage og lørdage samt
-                  tirsdage og fredage aften – medmindre andet er aftalt.
+                  tirsdag og fredag aften – medmindre andet er aftalt.
                 </p>
               </div>
 
