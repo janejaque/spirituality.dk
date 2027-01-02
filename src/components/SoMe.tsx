@@ -21,7 +21,7 @@ const SoMe = () => {
           <div className="bg-card rounded-2xl border border-accent/30 shadow-sm px-8 py-10">
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://www.facebook.com/950538501482224"
+                href="https://www.facebook.com/people/Spirituality-v-Jane-Jaqu%C3%A9/61587447566614/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-w-44 items-center justify-center rounded-full border border-accent/40 bg-accent/10 px-7 py-3.5 font-body text-base font-medium text-foreground transition-colors duration-300 hover:border-accent hover:bg-accent/20 hover:text-accent"
