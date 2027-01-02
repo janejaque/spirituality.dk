@@ -21,7 +21,7 @@ const SoMe = () => {
           <div className="bg-card rounded-2xl border border-accent/30 shadow-sm px-8 py-10">
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://www.facebook.com/search/top?q=Clairvoyance%20Bliv%20set%20find%20ro%20og%20retning"
+                href="https://www.facebook.com/search/top?q=spirituality%20v.%20Jane%20Jaqu%C3%A9"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-w-44 items-center justify-center rounded-full border border-accent/40 bg-accent/10 px-7 py-3.5 font-body text-base font-medium text-foreground transition-colors duration-300 hover:border-accent hover:bg-accent/20 hover:text-accent"
@@ -49,7 +49,7 @@ const SoMe = () => {
             <p className="font-body text-sm text-muted-foreground text-center mt-8 leading-relaxed">
               Facebook-siden hedder{" "}
               <span className="font-semibold text-foreground">
-                Clairvoyance. Bliv set, find ro og retning
+                spirituality v. Jane Jaqué
               </span>{" "}
               – hvor jeg deler clairvoyance, inspiration og ledige tider.
             </p>
